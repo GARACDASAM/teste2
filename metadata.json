@@ -1,0 +1,6 @@
+{
+  "name": "Compartilhamento de Tela WebRTC",
+  "description": "Compartilhe a tela do seu computador em tempo real com baixa latência usando WebRTC e WebSockets.",
+  "requestFramePermissions": ["display-capture"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
